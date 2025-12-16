@@ -1,0 +1,208 @@
+*{
+    margin:0;
+    padding:0;
+    border:0;
+    outline:0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+body{
+    /* background:#eca427; */
+    height:100vh;  
+   
+}
+
+
+.container__form{
+    width:50rem;
+    height:auto;
+    background:white;
+    padding:2rem 1.5rem 2rem;
+    box-shadow: 0 0 0.5rem rgba(0,0,0,0.5);
+    border-radius: 10px;
+    margin:2rem auto;
+}
+
+.home-page{
+
+    padding:1rem 2rem;
+    background:transparent;
+    position:relative;
+    top:3rem;
+    color:orange;
+    border:2px solid orange;
+    box-shadow: 0 0 0.3rem rgba(0,0,0,0.2);
+    cursor:pointer;
+    margin-left:19.5rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    transition:0.5s;
+}
+
+.home-page:hover{
+    background:orange;
+    color:white;
+    
+}
+
+h1{
+    text-align:center;
+    color:orange;
+    font-size:2.5rem;
+    margin-top:5rem;
+}
+
+#admission-text{
+    text-align:center;
+    color:#191919;
+    font-size:1.7rem;
+}
+
+input{
+    width:100%;
+    height:2.5rem;
+    background:whitesmoke;
+    padding:0.9rem;
+}
+.form-control{
+    margin:2rem;
+    
+}
+
+.form-control p{
+    /* margin-left:2.5rem; */
+}
+
+.radio-box{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap:10px;
+    position:relative;
+    
+}
+
+.radio-box input{
+    width:1.2rem;
+    cursor:pointer;
+    
+}
+
+#msg{
+    color:green;
+    font-size:0.9rem;
+    width:90%;
+    text-align: left;
+    margin-left:2.5rem;
+}
+
+
+.file-upload-input{
+    background:transparent;
+}
+
+select{
+    margin-left:3rem;
+    padding:0.5rem;
+    border:2px solid gray;
+    color:gray;
+    border-radius: 4px;
+    cursor:pointer;
+}
+
+
+button{
+    width:15rem;
+    height:3.5rem;
+    background:dodgerblue;
+    color:white;
+    margin-left:2rem;
+    cursor: pointer;
+    margin-top:1rem;
+}
+
+.form-control p{
+    margin-bottom:0.5rem;
+    margin-left:0.5rem;
+    
+}
+
+.form-control .uplaod-report-card-input{
+    font-size:0.8rem;
+    color:gray;
+}
+
+span{
+    color:red;
+    font-size:1.5rem;
+}
+
+/********************Tablet Responsivenes*************************8/
+
+
+@media(max-width:1024px){
+       .container__form{
+        width:40rem;
+        /* margin-top:70rem; */
+    }
+    .home-page{
+        margin-left:2rem;        
+    }
+    h1{
+        font-size:1.8rem;
+    }
+    .home-page{
+        margin-left:12rem;
+    }
+    
+}
+
+
+
+@media(max-width:1000px){
+       .container__form{
+        width:40rem;
+        /* margin-top:60rem; */
+    }
+    .home-page{
+        margin-left:2rem;        
+    }
+    h1{
+        font-size:1.3rem;
+    }
+    .home-page{
+        margin-left:12rem;
+    }
+    
+}
+
+/************************Mobile Responsiveness********************/
+
+
+@media(max-width:600px){
+    
+    .container__form{
+        width:20rem;
+        /* margin-top:70rem; */
+    }
+    #warning-text{
+        text-align:center;
+        padding-right:2.5rem;
+    }
+    button{
+        margin-left:1.0rem;
+    }
+    h1{
+        font-size:1.2rem;
+    }
+    #admission-text{
+        font-size:1rem
+    }
+
+    .home-page{
+        padding:0.5rem 1rem;
+        margin-left:3rem;
+    }
+}
